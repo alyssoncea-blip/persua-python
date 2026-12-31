@@ -1,0 +1,5 @@
+# Persua-like (Python) — dependências de DESENVOLVIMENTO / build
+# Não são necessárias para rodar o app, só para gerar o .exe.
+# Instale com:  pip install -r requirements-dev.txt
+
+pyinstaller>=6.0

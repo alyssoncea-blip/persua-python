@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+config.json
+history.jsonl
+*.wav
+*.egg-info/
+dist/
+build/

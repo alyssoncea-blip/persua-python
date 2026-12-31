@@ -1,0 +1,20 @@
+# Persua-like (Python) — dependências
+# Instale com:  pip install -r requirements.txt
+
+# UI (overlay flutuante) — só o essencial (QtCore/QtGui/QtWidgets)
+PySide6-Essentials>=6.6
+
+# Transcrição 100% local ( Whisper acelerado )
+faster-whisper>=1.2.1
+
+# Captura de áudio via WASAPI no Windows (mic + loopback para a Fase 2)
+pyaudiowpatch>=0.2.12
+
+# Chamadas HTTP (APIs OpenAI-compatível e Ollama)
+requests>=2.31
+
+# Hotkeys globais (Ctrl+D / Ctrl+B) sem precisar de admin no Windows
+pynput>=1.7
+
+# Tratamento de áudio
+numpy>=1.24
